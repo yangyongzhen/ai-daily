@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T11:28:45+08:00",
+  "title": "2026-12-19 · 今日 AI 与科技精选",
+  "intro": "今天从 6 个公开信息源中筛出 10 条动态，覆盖模型、开源、产品与行业观察，按热度与时效综合排序，供你快速浏览。",
+  "keywords": [
+    "动态",
+    "模型",
+    "研究",
+    "开源"
+  ],
+  "editor_note": "",
+  "items": [
+    {
+      "id": "8cdb3fd3afd1",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "summary": "点击阅读原文查看完整内容。",
+      "why": "",
+      "category": "动态",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "published_at": "2026-12-18T23:17:24+00:00",
+      "metrics": {
+        "points": 312,
+        "comments": 75
+      },
+      "score": 104.32
+    },
+    {
+      "id": "dad0ae4fb981",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "summary": "点击阅读原文查看完整内容。",
+      "why": "",
+      "category": "模型",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "published_at": "2026-12-18T16:04:39+00:00",
+      "metrics": {
+        "points": 412,
+        "comments": 181
+      },
+      "score": 103.44
+    },
+    {
+      "id": "6ea8f81ab6af",
+      "title": "Gemini Helium",
+      "summary": "点击阅读原文查看完整内容。",
+      "why": "",
+      "category": "模型",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "published_at": "2026-12-18T16:33:12+00:00",
+      "metrics": {
+        "points": 633,
+        "comments": 519
+      },
+      "score": 101.63
+    },
+    {
+      "id": "00ea9596e554",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "why": "",
+      "category": "研究",
+      "tags": [
+        "研究"
+      ],
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published_at": "2026-12-18T20:48:26+00:00",
+      "metrics": {},
+      "score": 88.33
+    },
+    {
+      "id": "9118165458ff",
+      "title": "walidboulanouar/freefall",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "ai-agent",
+        "claude",
+        "computer-use"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "published_at": "2026-12-15T00:03:35+00:00",
+      "metrics": {
+        "stars": 30989,
+        "forks": 5371,
+        "language": "Python"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "65d5d0cc3d7f",
+      "title": "51bodila/all-uncensored-ai",
+      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "abliterated",
+        "cli",
+        "gguf"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "published_at": "2026-12-10T16:25:28+00:00",
+      "metrics": {
+        "stars": 7968,
+        "forks": 846,
+        "language": "Python"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "6d796986afb2",
+      "title": "doorlessai/explainer-video",
+      "summary": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "published_at": "2026-12-06T11:32:02+00:00",
+      "metrics": {
+        "stars": 3659,
+        "forks": 555,
+        "language": "HTML"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "6970dc72aefa",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "why": "",
+      "category": "观点",
+      "tags": [
+        "观点"
+      ],
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published_at": "2026-12-18T23:43:27+00:00",
+      "metrics": {},
+      "score": 84.5
+    },
+    {
+      "id": "b0a699581135",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "why": "",
+      "category": "产品",
+      "tags": [
+        "产品"
+      ],
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published_at": "2026-12-18T22:19:44+00:00",
+      "metrics": {},
+      "score": 83.94
+    },
+    {
+      "id": "76e62ef18444",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.…",
+      "why": "",
+      "category": "模型",
+      "tags": [
+        "模型"
+      ],
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "published_at": "2026-12-18T13:00:03+00:00",
+      "metrics": {},
+      "score": 82.46
+    }
+  ],
+  "stats": {
+    "sources_total": 8,
+    "sources_ok": 6,
+    "sources_failed": [],
+    "candidates": 54,
+    "selected": 10,
+    "max_items": 10,
+    "mode": "rule",
+    "llm_model": ""
+  },
+  "disclaimer": "内容由程序从公开信息源自动采集整理，版权归原作者所有，请以原文为准。"
+}

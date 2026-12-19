@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>关于 AI 日刊｜编辑原则、来源与 AI 使用说明</title>
+  <meta name="description" content="了解 AI 日刊如何从公开信息源采集内容、筛选排序、使用 AI 整理，以及隐私、版权与免责声明。">
+  <meta name="theme-color" content="#f4f1e8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111512" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="关于 AI 日刊｜编辑原则、来源与 AI 使用说明">
+  <meta property="og:description" content="了解 AI 日刊如何从公开信息源采集内容、筛选排序、使用 AI 整理，以及隐私、版权与免责声明。">
+  <meta property="og:url" content="https://yourname.github.io/ai-daily/about.html">
+  <meta property="og:site_name" content="AI 日刊">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://yourname.github.io/ai-daily/about.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="AI 日刊 RSS" href="feed.xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="AI 日刊首页">
+      <span class="brand-mark" aria-hidden="true">AI</span>
+      <span class="brand-name">AI 日刊<small>DAILY AI DIGEST</small></span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="archive/index.html">往期</a>
+      <a href="about.html" class="is-active">关于</a>
+    </nav>
+    <a class="rss-link" href="feed.xml">RSS <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main class="wrap about-page" id="main">
+  <section class="page-hero">
+    <div class="kicker">ABOUT THIS SITE</div>
+    <h1>关于 AI 日刊</h1>
+    <p>一个由程序每天自动维护的静态资讯站：从公开来源发现值得读的内容，用 AI 帮忙整理，再让人决定是否点开原文。</p>
+  </section>
+  <div class="about-grid">
+    <article class="step-card"><span>01</span><h3>采集</h3><p>读取公开 RSS、Hacker News API、GitHub API 与 arXiv 接口，不抓取需要登录的内容。</p></article>
+    <article class="step-card"><span>02</span><h3>筛选</h3><p>按时效、来源权重、热度指标和关键词相关性排序，去重并控制单一来源占比。</p></article>
+    <article class="step-card"><span>03</span><h3>AI 整理</h3><p>可选接入 OpenAI 兼容的大模型接口，筛出重点并生成中文标题、摘要与推荐语。</p></article>
+    <article class="step-card"><span>04</span><h3>发布</h3><p>渲染为静态首页、往期存档、RSS 与 Sitemap，由 GitHub Actions 定时部署到 GitHub Pages。</p></article>
+  </div>
+  <div class="prose">
+    <h2>编辑原则</h2>
+    <ul>
+      <li><strong>保留来源：</strong>每条内容都保留原始链接，摘要只用于帮助判断是否值得阅读，不转载全文。</li>
+      <li><strong>不编造事实：</strong>AI 摘要采用“只能依据给定材料”的提示约束；信息不足时宁可写得简略。</li>
+      <li><strong>可降级：</strong>未配置 AI 密钥或模型调用失败时，自动回退到规则筛选模式，站点仍照常更新。</li>
+      <li><strong>不做个性化追踪：</strong>本站是纯静态页面，不设置登录、评论或第三方统计脚本。</li>
+    </ul>
+    <div class="callout"><strong>AI 透明度：</strong>页面会标记“AI 编辑”或“规则筛选”模式。标题、摘要和推荐语可能由 AI 生成，也可能存在错误、过时或遗漏，请始终以原始来源为准。</div>
+    <h2>信息来源</h2>
+    <p>以下为当前配置的公开来源。你可以修改 <code>config/sources.json</code> 增删来源、调整权重或关闭某个源：</p>
+    <ul class="source-list"><li><strong>Hacker News</strong><span>动态</span></li><li><strong>GitHub 新项目</strong><span>开源</span></li><li><strong>arXiv cs.AI</strong><span>研究</span></li><li><strong>TechCrunch AI</strong><span>AI</span></li><li><strong>The Verge AI</strong><span>AI</span></li><li><strong>少数派</strong><span>效率</span></li></ul>
+    <h2>版权与反馈</h2>
+    <p>文章来源与图片等版权归原作者或原发布机构所有。本站仅展示标题、简短摘要和指向原文的链接。若你是权利人或当事人，认为某条摘要不准确或希望移除，请通过项目仓库提交 Issue，我们会尽快处理。</p>
+    <h2>订阅方式</h2>
+    <p>把 <a class="inline-link" href="feed.xml">RSS 地址</a> 添加到任意 RSS 阅读器即可每日接收更新。本站不收集邮箱，也不发送营销邮件。</p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark small" aria-hidden="true">AI</span>
+      <div>
+        <strong>AI 日刊</strong>
+        <p>每天 5 分钟，读懂 AI、开源与科技圈的新变化。</p>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <p>内容来自公开 RSS / API / 论文接口，版权归原作者所有，原文链接均已保留。</p>
+      <p>AI 与自动规则可能存在疏漏或误判，请以原始来源为准。</p>
+      <div class="footer-links">
+        <a href="index.html">首页</a>
+        <a href="archive/index.html">往期</a>
+        <a href="about.html">关于</a>
+        <a href="feed.xml">RSS</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

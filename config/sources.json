@@ -1,0 +1,86 @@
+{
+  "max_items": 10,
+  "max_per_source": 3,
+  "max_age_hours": 72,
+  "llm_candidates": 24,
+  "sources": [
+    {
+      "name": "Hacker News",
+      "type": "hn",
+      "weight": 1.0,
+      "category": "动态",
+      "enabled": true,
+      "limit": 20,
+      "min_points": 15
+    },
+    {
+      "name": "GitHub 新项目",
+      "type": "github",
+      "weight": 0.92,
+      "category": "开源",
+      "enabled": true,
+      "limit": 8,
+      "days": 14,
+      "min_stars": 50,
+      "max_age_hours": 336
+    },
+    {
+      "name": "arXiv cs.AI",
+      "type": "arxiv",
+      "weight": 0.88,
+      "category": "研究",
+      "enabled": true,
+      "limit": 8,
+      "query": "cat:cs.AI",
+      "max_age_hours": 96
+    },
+    {
+      "name": "TechCrunch AI",
+      "type": "rss",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "weight": 1.0,
+      "category": "AI",
+      "enabled": true,
+      "limit": 8
+    },
+    {
+      "name": "The Verge AI",
+      "type": "rss",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "weight": 0.95,
+      "category": "AI",
+      "enabled": true,
+      "limit": 8
+    },
+    {
+      "name": "机器之心",
+      "type": "rss",
+      "url": "https://www.jiqizhixin.com/rss",
+      "weight": 0.95,
+      "category": "AI",
+      "enabled": false,
+      "limit": 8,
+      "note": "当前返回 HTML 页面，非有效 RSS；如后续恢复可改 enabled 为 true"
+    },
+    {
+      "name": "少数派",
+      "type": "rss",
+      "url": "https://sspai.com/feed",
+      "weight": 0.86,
+      "category": "效率",
+      "enabled": true,
+      "limit": 8,
+      "focus_regex": "(?<![a-z])(ai|llm|gpt|claude|gemini|deepseek|cursor|agent|copilot|open source)(?![a-z])|智能体|大模型|模型|效率|工具|开源|编程|开发者|人工智能"
+    },
+    {
+      "name": "36氪",
+      "type": "rss",
+      "url": "https://36kr.com/feed",
+      "weight": 0.82,
+      "category": "商业",
+      "enabled": false,
+      "limit": 8,
+      "note": "当前返回反爬验证页，禁用；可替换为稳定 RSS 源"
+    }
+  ]
+}
