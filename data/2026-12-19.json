@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T11:35:08+08:00",
+  "generated_at": "2026-12-19T11:51:29+08:00",
   "title": "2026-12-19 · 今日 AI 与科技精选",
   "intro": "今天从 6 个公开信息源中筛出 10 条动态，覆盖模型、开源、产品与行业观察，按热度与时效综合排序，供你快速浏览。",
   "keywords": [
@@ -24,10 +24,10 @@
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "published_at": "2026-12-18T23:17:24+00:00",
       "metrics": {
-        "points": 317,
-        "comments": 78
+        "points": 338,
+        "comments": 80
       },
-      "score": 104.28
+      "score": 104.17
     },
     {
       "id": "dad0ae4fb981",
@@ -42,10 +42,10 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "published_at": "2026-12-18T16:04:39+00:00",
       "metrics": {
-        "points": 413,
-        "comments": 181
+        "points": 414,
+        "comments": 187
       },
-      "score": 103.4
+      "score": 103.29
     },
     {
       "id": "6ea8f81ab6af",
@@ -60,10 +60,10 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "published_at": "2026-12-18T16:33:12+00:00",
       "metrics": {
-        "points": 633,
-        "comments": 519
+        "points": 635,
+        "comments": 523
       },
-      "score": 101.59
+      "score": 101.48
     },
     {
       "id": "00ea9596e554",
@@ -78,7 +78,7 @@
       "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "published_at": "2026-12-18T20:48:26+00:00",
       "metrics": {},
-      "score": 88.29
+      "score": 88.18
     },
     {
       "id": "9118165458ff",
@@ -95,8 +95,8 @@
       "url": "https://github.com/walidboulanouar/freefall",
       "published_at": "2026-12-15T00:03:35+00:00",
       "metrics": {
-        "stars": 30999,
-        "forks": 5374,
+        "stars": 31041,
+        "forks": 5378,
         "language": "Python"
       },
       "score": 84.6
@@ -116,8 +116,8 @@
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "published_at": "2026-12-10T16:25:28+00:00",
       "metrics": {
-        "stars": 7968,
-        "forks": 846,
+        "stars": 7971,
+        "forks": 847,
         "language": "Python"
       },
       "score": 84.6
@@ -137,7 +137,7 @@
       "url": "https://github.com/doorlessai/explainer-video",
       "published_at": "2026-12-06T11:32:02+00:00",
       "metrics": {
-        "stars": 3660,
+        "stars": 3661,
         "forks": 555,
         "language": "HTML"
       },
@@ -156,7 +156,7 @@
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "published_at": "2026-12-18T23:43:27+00:00",
       "metrics": {},
-      "score": 84.46
+      "score": 84.35
     },
     {
       "id": "b0a699581135",
@@ -171,7 +171,7 @@
       "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "published_at": "2026-12-18T22:19:44+00:00",
       "metrics": {},
-      "score": 83.9
+      "score": 83.79
     },
     {
       "id": "76e62ef18444",
@@ -186,7 +186,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
       "published_at": "2026-12-18T13:00:03+00:00",
       "metrics": {},
-      "score": 82.42
+      "score": 82.31
     }
   ],
   "stats": {
