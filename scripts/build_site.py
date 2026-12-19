@@ -19,6 +19,7 @@ DATA_DIR = ROOT / "data"
 PUBLIC_DIR = ROOT / "public"
 ASSETS_DIR = ROOT / "assets"
 CONFIG_PATH = ROOT / "config" / "sources.json"
+BLOG_DIR = ROOT / "content" / "blog"
 TZ = ZoneInfo(os.environ.get("TZ", "Asia/Shanghai"))
 WEEKDAYS = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"]
 
@@ -161,6 +162,7 @@ def header_html(prefix: str, active: str) -> str:
     <nav class="site-nav" aria-label="主导航">
       {nav_link("home", "index.html", "首页")}
       {nav_link("archive", "archive/index.html", "往期")}
+      {nav_link("blog", "blog/index.html", "文章")}
       {nav_link("about", "about.html", "关于")}
     </nav>
     <a class="rss-link" href="{prefix}feed.xml">RSS <span aria-hidden="true">↗</span></a>
@@ -184,6 +186,7 @@ def footer_html(prefix: str) -> str:
       <div class="footer-links">
         <a href="{prefix}index.html">首页</a>
         <a href="{prefix}archive/index.html">往期</a>
+        <a href="{prefix}blog/index.html">文章</a>
         <a href="{prefix}about.html">关于</a>
         <a href="{prefix}feed.xml">RSS</a>
       </div>
@@ -628,6 +631,269 @@ def render_about() -> str:
 """
 
 
+def parse_front_matter(text: str) -> tuple[dict[str, str], str]:
+    match = re.match(r"^\ufeff?---\s*\n(.*?)\n---[ \t]*(?:\n|$)", text, flags=re.S)
+    if not match:
+        return {}, text
+    meta: dict[str, str] = {}
+    for line in match.group(1).splitlines():
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#") or ":" not in stripped:
+            continue
+        key, value = stripped.split(":", 1)
+        key = key.strip()
+        value = value.strip()
+        if len(value) >= 2 and value[0] == value[-1] and value[0] in ("'", '"'):
+            value = value[1:-1]
+        if key:
+            meta[key] = value
+    return meta, text[match.end():].lstrip("\n")
+
+
+def parse_tags(raw: str) -> list[str]:
+    value = (raw or "").strip()
+    if value.startswith("[") and value.endswith("]"):
+        value = value[1:-1]
+    parts = [part.strip().strip("'\"") for part in re.split(r"[,，、;；]", value)]
+    return [part for part in parts if part][:8]
+
+
+def render_inline_markdown(text: str) -> str:
+    escaped = e(text)
+    code_spans: list[str] = []
+
+    def stash_code(match: re.Match) -> str:
+        code_spans.append(match.group(1))
+        return f"\x00CODE{len(code_spans) - 1}\x00"
+
+    escaped = re.sub(r"`([^`]+)`", stash_code, escaped)
+
+    def render_link(match: re.Match) -> str:
+        label = match.group(1)
+        raw_url = html.unescape(match.group(2))
+        url = safe_url(raw_url)
+        if url == "#":
+            return label
+        return (
+            f'<a href="{e(url)}" target="_blank" rel="noopener noreferrer">'
+            f"{label}</a>"
+        )
+
+    escaped = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", render_link, escaped)
+    escaped = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", escaped)
+    for idx, span in enumerate(code_spans):
+        escaped = escaped.replace(f"\x00CODE{idx}\x00", f"<code>{span}</code>")
+    return escaped
+
+
+def render_markdown(markdown_text: str) -> str:
+    lines = markdown_text.replace("\r\n", "\n").replace("\r", "\n").split("\n")
+    blocks: list[str] = []
+    i = 0
+    total = len(lines)
+    while i < total:
+        stripped = lines[i].strip()
+        if not stripped:
+            i += 1
+            continue
+        if stripped.startswith("```"):
+            i += 1
+            code_lines: list[str] = []
+            while i < total and not lines[i].strip().startswith("```"):
+                code_lines.append(lines[i])
+                i += 1
+            if i < total:
+                i += 1
+            blocks.append(f"<pre><code>{e(chr(10).join(code_lines))}</code></pre>")
+            continue
+        if stripped in ("---", "***", "___"):
+            blocks.append("<hr>")
+            i += 1
+            continue
+        heading = re.match(r"^(#{1,4})\s+(.+)$", stripped)
+        if heading:
+            level = len(heading.group(1))
+            blocks.append(f"<h{level}>{render_inline_markdown(heading.group(2).strip())}</h{level}>")
+            i += 1
+            continue
+        if stripped.startswith(">"):
+            quote_lines: list[str] = []
+            while i < total and lines[i].strip().startswith(">"):
+                quote_lines.append(lines[i].strip()[1:].strip())
+                i += 1
+            content = "<br>".join(render_inline_markdown(line) for line in quote_lines if line)
+            blocks.append(f"<blockquote><p>{content}</p></blockquote>")
+            continue
+        if re.match(r"^[-*]\s+", stripped):
+            list_items: list[str] = []
+            while i < total and re.match(r"^[-*]\s+", lines[i].strip()):
+                item_text = re.sub(r"^[-*]\s+", "", lines[i].strip())
+                list_items.append(f"<li>{render_inline_markdown(item_text)}</li>")
+                i += 1
+            blocks.append("<ul>" + "".join(list_items) + "</ul>")
+            continue
+        if re.match(r"^\d+[.)]\s+", stripped):
+            ordered_items: list[str] = []
+            while i < total and re.match(r"^\d+[.)]\s+", lines[i].strip()):
+                item_text = re.sub(r"^\d+[.)]\s+", "", lines[i].strip())
+                ordered_items.append(f"<li>{render_inline_markdown(item_text)}</li>")
+                i += 1
+            blocks.append("<ol>" + "".join(ordered_items) + "</ol>")
+            continue
+        paragraph = [stripped]
+        i += 1
+        while i < total:
+            nxt = lines[i].strip()
+            if (
+                not nxt
+                or nxt.startswith(("#", ">", "```"))
+                or nxt in ("---", "***", "___")
+                or re.match(r"^[-*]\s+", nxt)
+                or re.match(r"^\d+[.)]\s+", nxt)
+            ):
+                break
+            paragraph.append(nxt)
+            i += 1
+        blocks.append(f"<p>{render_inline_markdown(' '.join(paragraph))}</p>")
+    return "\n".join(blocks)
+
+
+def load_blog_posts() -> list[dict]:
+    posts: list[dict] = []
+    if not BLOG_DIR.exists():
+        return posts
+    for path in sorted(BLOG_DIR.glob("*.md")):
+        try:
+            raw = path.read_text(encoding="utf-8")
+        except Exception as exc:  # noqa: BLE001
+            print(f"[warn] 跳过无法读取的文章 {path.name}: {exc}", flush=True)
+            continue
+        meta, body_md = parse_front_matter(raw)
+        date_value = meta.get("date", "").strip()
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date_value):
+            date_value = datetime.fromtimestamp(path.stat().st_mtime, tz=timezone.utc).strftime("%Y-%m-%d")
+        title = meta.get("title", "").strip() or path.stem
+        description = (meta.get("description") or meta.get("desc") or "").strip()
+        body_html = render_markdown(body_md)
+        plain = re.sub(r"<[^>]+>", "", body_html)
+        minutes = max(2, (len(plain) + 449) // 450)
+        posts.append(
+            {
+                "slug": path.stem,
+                "title": title,
+                "date": date_value,
+                "description": description,
+                "tags": parse_tags(meta.get("tags", "")),
+                "body_html": body_html,
+                "minutes": minutes,
+                "path": f"blog/{path.stem}.html",
+            }
+        )
+    posts.sort(key=lambda item: (item["date"], item["slug"]), reverse=True)
+    return posts
+
+
+def render_blog_index(posts: list[dict]) -> str:
+    prefix = "../"
+    head = head_html(
+        title="项目博文｜AI 日刊",
+        desc="记录 AI 日刊的设计、实现与自动更新实践，也介绍如何把它变成自己的垂直资讯日报。",
+        prefix=prefix,
+        canonical_path="blog/index.html",
+    )
+    cards: list[str] = []
+    for post in posts:
+        tags = "".join(f'<span class="blog-tag">{e(tag)}</span>' for tag in post["tags"][:5])
+        cards.append(
+            f"""<article class="blog-card">
+  <div class="blog-meta"><span>{e(post["date"])}</span>{tags}</div>
+  <h2><a href="{e(post["slug"])}.html">{e(post["title"])}</a></h2>
+  <p>{e(post["description"])}</p>
+  <a class="text-link" href="{e(post["slug"])}.html">阅读全文 →</a>
+</article>"""
+        )
+    listing = "".join(cards) if cards else '<p class="empty">还没有发布博文。</p>'
+    return f"""{head}<body>
+{header_html(prefix, "blog")}
+<main class="wrap" id="main">
+  <section class="page-hero">
+    <div class="kicker">BLOG</div>
+    <h1>项目博文</h1>
+    <p>记录 AI 日刊的设计、实现与自动更新实践。</p>
+  </section>
+  <div class="blog-list">{listing}</div>
+</main>
+{footer_html(prefix)}
+</body>
+</html>
+"""
+
+
+def render_blog_article(post: dict) -> str:
+    prefix = "../"
+    base = site_url()
+    canonical = f"{base}{post['path']}"
+    jsonld = {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": post["title"],
+        "description": post["description"],
+        "datePublished": post["date"],
+        "dateModified": post["date"],
+        "inLanguage": "zh-CN",
+        "url": canonical,
+        "mainEntityOfPage": canonical,
+        "author": {"@type": "Organization", "name": "AI 日刊"},
+        "publisher": {"@type": "Organization", "name": "AI 日刊"},
+        "isPartOf": {
+            "@type": "Blog",
+            "name": "AI 日刊项目博文",
+            "url": f"{base}blog/index.html",
+        },
+    }
+    head = head_html(
+        title=f"{post['title']}｜AI 日刊",
+        desc=post["description"] or post["title"],
+        prefix=prefix,
+        canonical_path=post["path"],
+        og_type="article",
+        jsonld=jsonld,
+    )
+    tags = "".join(f'<span class="story-tag">{e(tag)}</span>' for tag in post["tags"][:5])
+    return f"""{head}<body>
+{header_html(prefix, "blog")}
+<main class="wrap" id="main">
+  <article class="blog-article">
+    <header class="article-hero">
+      <a class="back-link" href="index.html">← 全部文章</a>
+      <div class="article-meta"><span>BLOG</span><span>{e(post["date"])}</span><span>约 {post["minutes"]} 分钟阅读</span></div>
+      <h1>{e(post["title"])}</h1>
+      <p class="article-desc">{e(post["description"])}</p>
+      <div class="article-tags">{tags}</div>
+    </header>
+    <div class="article-body">{post["body_html"]}</div>
+    <aside class="article-cta">
+      <div class="kicker">DAILY AI DIGEST</div>
+      <h2>每天 5 分钟，读懂 AI 与开源圈</h2>
+      <p>访问 AI 日刊，获取每天自动更新的 AI、开源与科技精选。</p>
+      <div class="side-actions">
+        <a class="btn btn-primary" href="../index.html">阅读最新一期 <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="../feed.xml">RSS 订阅</a>
+        <button class="btn btn-ghost" type="button" data-copy-link>分享本文</button>
+      </div>
+    </aside>
+    <nav class="issue-nav" aria-label="文章导航">
+      <a href="index.html">← 全部文章</a>
+      <a href="../index.html">返回 AI 日刊首页 →</a>
+    </nav>
+  </article>
+</main>
+{footer_html(prefix)}
+</body>
+</html>
+"""
+
+
 def render_feed(digests: list[dict]) -> str:
     base = site_url()
     latest = digests[0]
@@ -664,13 +930,17 @@ def render_feed(digests: list[dict]) -> str:
 """
 
 
-def render_sitemap(digests: list[dict]) -> str:
+def render_sitemap(digests: list[dict], posts: list[dict] | None = None) -> str:
     base = site_url()
+    posts = posts or []
     urls: list[tuple[str, str]] = [
         (base, digests[0]["date"]),
         (f"{base}archive/index.html", digests[0]["date"]),
+        (f"{base}blog/index.html", posts[0]["date"] if posts else digests[0]["date"]),
         (f"{base}about.html", digests[0]["date"]),
     ]
+    for post in posts:
+        urls.append((f"{base}{post['path']}", post["date"]))
     for digest in digests:
         urls.append((f"{base}posts/{digest['date']}.html", digest["date"]))
     body = "\n".join(
@@ -711,9 +981,13 @@ def build_all() -> list[dict]:
     for digest in digests:
         write_text(f"posts/{digest['date']}.html", render_day_page(digest, digests))
     write_text("archive/index.html", render_archive(digests))
+    posts = load_blog_posts()
+    write_text("blog/index.html", render_blog_index(posts))
+    for post in posts:
+        write_text(post["path"], render_blog_article(post))
     write_text("about.html", render_about())
     write_text("feed.xml", render_feed(digests))
-    write_text("sitemap.xml", render_sitemap(digests))
+    write_text("sitemap.xml", render_sitemap(digests, posts))
     write_text(
         "robots.txt",
         f"User-agent: *\nAllow: /\nSitemap: {site_url()}sitemap.xml\n",
@@ -721,8 +995,8 @@ def build_all() -> list[dict]:
     write_text(".nojekyll", "")
 
     print(
-        f"[ok] 已生成静态站点：{len(digests)} 期日报，"
-        f"首页 + {len(digests)} 个每日页 + 往期页 + 关于页 + RSS/Sitemap",
+        f"[ok] 已生成静态站点：{len(digests)} 期日报、{len(posts)} 篇博文，"
+        f"首页 + 每日页 + 往期页 + 博客页 + 关于页 + RSS/Sitemap",
         flush=True,
     )
     return digests

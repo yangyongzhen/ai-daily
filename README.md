@@ -21,6 +21,7 @@ ai-daily/
 │   ├── favicon.svg
 │   └── style.css                 # 编辑部风格响应式样式 + 深色模式
 ├── config/sources.json           # 信息源、权重、筛选参数
+├── content/blog/                 # 项目博文 Markdown（含 front-matter）
 ├── data/
 │   └── YYYY-MM-DD.json           # 每期日报数据（自动生成、自动提交）
 ├── public/                       # 纯静态站点产物（自动生成）
