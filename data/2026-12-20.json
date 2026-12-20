@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T08:53:24+08:00",
+  "title": "2026-12-20 · 今日 AI 与科技精选",
+  "intro": "今天从 6 个公开信息源中筛出 10 条动态，覆盖模型、开源、产品与行业观察，按热度与时效综合排序，供你快速浏览。",
+  "keywords": [
+    "模型",
+    "动态",
+    "研究",
+    "开源"
+  ],
+  "editor_note": "",
+  "items": [
+    {
+      "id": "4ea67ea86903",
+      "title": "Don't pay Claude API rates",
+      "summary": "点击阅读原文查看完整内容。",
+      "why": "",
+      "category": "模型",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "published_at": "2026-12-19T22:47:07+00:00",
+      "metrics": {
+        "points": 294,
+        "comments": 151
+      },
+      "score": 105.16
+    },
+    {
+      "id": "ae0e46fb49ab",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "summary": "点击阅读原文查看完整内容。",
+      "why": "",
+      "category": "动态",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "published_at": "2026-12-19T17:41:33+00:00",
+      "metrics": {
+        "points": 64,
+        "comments": 8
+      },
+      "score": 103.52
+    },
+    {
+      "id": "94897282cadc",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Scienc…",
+      "why": "",
+      "category": "研究",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "published_at": "2026-12-19T18:29:30+00:00",
+      "metrics": {
+        "points": 1004,
+        "comments": 347
+      },
+      "score": 103.44
+    },
+    {
+      "id": "18892e40b418",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "why": "",
+      "category": "研究",
+      "tags": [
+        "研究"
+      ],
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "published_at": "2026-12-19T20:05:57+00:00",
+      "metrics": {},
+      "score": 89.08
+    },
+    {
+      "id": "9118165458ff",
+      "title": "walidboulanouar/freefall",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "ai-agent",
+        "claude",
+        "computer-use"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "published_at": "2026-12-15T00:03:35+00:00",
+      "metrics": {
+        "stars": 33825,
+        "forks": 5776,
+        "language": "Python"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "65d5d0cc3d7f",
+      "title": "51bodila/all-uncensored-ai",
+      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "abliterated",
+        "cli",
+        "gguf"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "published_at": "2026-12-10T16:25:28+00:00",
+      "metrics": {
+        "stars": 8144,
+        "forks": 881,
+        "language": "Python"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "f30cb6133665",
+      "title": "lymvista/DeskDive",
+      "summary": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "codex",
+        "computer-use",
+        "computer-use-agent"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/lymvista/DeskDive",
+      "published_at": "2026-12-15T09:45:49+00:00",
+      "metrics": {
+        "stars": 4010,
+        "forks": 433,
+        "language": "Rust"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "6f6076fcce60",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "why": "",
+      "category": "工具",
+      "tags": [
+        "工具"
+      ],
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published_at": "2026-12-19T20:43:28+00:00",
+      "metrics": {},
+      "score": 84.33
+    },
+    {
+      "id": "c41f831258f8",
+      "title": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the pu…",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "开源"
+      ],
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "published_at": "2026-12-20T00:06:08+00:00",
+      "metrics": {},
+      "score": 82.94
+    },
+    {
+      "id": "a5e005ca2a0e",
+      "title": "Our favorite Installer things of 2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and…",
+      "why": "",
+      "category": "AI",
+      "tags": [
+        "AI"
+      ],
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "published_at": "2026-12-19T18:42:05+00:00",
+      "metrics": {},
+      "score": 80.77
+    }
+  ],
+  "stats": {
+    "sources_total": 8,
+    "sources_ok": 6,
+    "sources_failed": [],
+    "candidates": 52,
+    "selected": 10,
+    "max_items": 10,
+    "mode": "rule",
+    "llm_model": ""
+  },
+  "disclaimer": "内容由程序从公开信息源自动采集整理，版权归原作者所有，请以原文为准。"
+}
