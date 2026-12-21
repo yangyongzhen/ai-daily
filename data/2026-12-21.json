@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T09:13:32+08:00",
+  "title": "2026-12-21 · 今日 AI 与科技精选",
+  "intro": "今天从 6 个公开信息源中筛出 10 条动态，覆盖模型、开源、产品与行业观察，按热度与时效综合排序，供你快速浏览。",
+  "keywords": [
+    "模型",
+    "动态",
+    "AI",
+    "开源"
+  ],
+  "editor_note": "",
+  "items": [
+    {
+      "id": "7853dcdcae16",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "summary": "点击阅读原文查看完整内容。",
+      "why": "",
+      "category": "模型",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "published_at": "2026-12-20T19:52:05+00:00",
+      "metrics": {
+        "points": 426,
+        "comments": 132
+      },
+      "score": 103.86
+    },
+    {
+      "id": "17be08abfffb",
+      "title": "Block Anthropic traffic from your websites",
+      "summary": "点击阅读原文查看完整内容。",
+      "why": "",
+      "category": "动态",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://github.com/LEXUGE/robotic",
+      "published_at": "2026-12-20T12:37:23+00:00",
+      "metrics": {
+        "points": 1382,
+        "comments": 599
+      },
+      "score": 100.96
+    },
+    {
+      "id": "d3466f131b29",
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "summary": "点击阅读原文查看完整内容。",
+      "why": "",
+      "category": "动态",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "published_at": "2026-12-20T23:18:37+00:00",
+      "metrics": {
+        "points": 82,
+        "comments": 55
+      },
+      "score": 96.23
+    },
+    {
+      "id": "7b654328a508",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "why": "",
+      "category": "AI",
+      "tags": [
+        "AI"
+      ],
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "published_at": "2026-12-20T16:10:00+00:00",
+      "metrics": {},
+      "score": 87.38
+    },
+    {
+      "id": "6cd979dda254",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "why": "",
+      "category": "AI",
+      "tags": [
+        "AI"
+      ],
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "published_at": "2026-12-20T21:48:42+00:00",
+      "metrics": {},
+      "score": 84.63
+    },
+    {
+      "id": "9118165458ff",
+      "title": "walidboulanouar/freefall",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "ai-agent",
+        "claude",
+        "computer-use"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "published_at": "2026-12-15T00:03:35+00:00",
+      "metrics": {
+        "stars": 36178,
+        "forks": 6158,
+        "language": "Python"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "65d5d0cc3d7f",
+      "title": "51bodila/all-uncensored-ai",
+      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "abliterated",
+        "cli",
+        "gguf"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "published_at": "2026-12-10T16:25:28+00:00",
+      "metrics": {
+        "stars": 8260,
+        "forks": 896,
+        "language": "Python"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "f30cb6133665",
+      "title": "lymvista/DeskDive",
+      "summary": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "codex",
+        "computer-use",
+        "computer-use-agent"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/lymvista/DeskDive",
+      "published_at": "2026-12-15T09:45:49+00:00",
+      "metrics": {
+        "stars": 4521,
+        "forks": 492,
+        "language": "Rust"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "65afe2acf574",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the fiel…",
+      "why": "",
+      "category": "AI",
+      "tags": [
+        "AI"
+      ],
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "published_at": "2026-12-20T11:59:15+00:00",
+      "metrics": {},
+      "score": 82.95
+    },
+    {
+      "id": "e34dbfac8320",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "why": "",
+      "category": "AI",
+      "tags": [
+        "AI"
+      ],
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "published_at": "2026-12-20T17:26:34+00:00",
+      "metrics": {},
+      "score": 82.89
+    }
+  ],
+  "stats": {
+    "sources_total": 8,
+    "sources_ok": 6,
+    "sources_failed": [],
+    "candidates": 49,
+    "selected": 10,
+    "max_items": 10,
+    "mode": "rule",
+    "llm_model": ""
+  },
+  "disclaimer": "内容由程序从公开信息源自动采集整理，版权归原作者所有，请以原文为准。"
+}
