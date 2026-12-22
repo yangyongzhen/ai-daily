@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T11:18:27+08:00",
+  "title": "2026-12-22 · 今日 AI 与科技精选",
+  "intro": "今天从 6 个公开信息源中筛出 10 条动态，覆盖模型、开源、产品与行业观察，按热度与时效综合排序，供你快速浏览。",
+  "keywords": [
+    "动态",
+    "研究",
+    "模型",
+    "AI",
+    "开源"
+  ],
+  "editor_note": "",
+  "items": [
+    {
+      "id": "ec145deb7aea",
+      "title": "Kimi K3.2 Flash",
+      "summary": "点击阅读原文查看完整内容。",
+      "why": "",
+      "category": "动态",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "published_at": "2026-12-22T02:10:43+00:00",
+      "metrics": {
+        "points": 153,
+        "comments": 38
+      },
+      "score": 105.55
+    },
+    {
+      "id": "172b45a76fac",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "summary": "点击阅读原文查看完整内容。",
+      "why": "",
+      "category": "研究",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://commontraces.org/",
+      "published_at": "2026-12-21T19:52:37+00:00",
+      "metrics": {
+        "points": 501,
+        "comments": 56
+      },
+      "score": 105.03
+    },
+    {
+      "id": "d2af06b96eb0",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "summary": "点击阅读原文查看完整内容。",
+      "why": "",
+      "category": "模型",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "published_at": "2026-12-22T00:09:39+00:00",
+      "metrics": {
+        "points": 138,
+        "comments": 32
+      },
+      "score": 104.74
+    },
+    {
+      "id": "0a31499ad76e",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "why": "",
+      "category": "模型",
+      "tags": [
+        "模型"
+      ],
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "published_at": "2026-12-21T18:05:35+00:00",
+      "metrics": {},
+      "score": 87.31
+    },
+    {
+      "id": "b518ab3f7424",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the M…",
+      "why": "",
+      "category": "AI",
+      "tags": [
+        "AI"
+      ],
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "published_at": "2026-12-21T23:05:26+00:00",
+      "metrics": {},
+      "score": 86.56
+    },
+    {
+      "id": "2aadedf5bdf2",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its m…",
+      "why": "",
+      "category": "研究",
+      "tags": [
+        "研究"
+      ],
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "published_at": "2026-12-21T20:35:21+00:00",
+      "metrics": {},
+      "score": 85.56
+    },
+    {
+      "id": "65afe2acf574",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the fiel…",
+      "why": "",
+      "category": "AI",
+      "tags": [
+        "AI"
+      ],
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "published_at": "2026-12-21T19:51:07+00:00",
+      "metrics": {},
+      "score": 85.27
+    },
+    {
+      "id": "9118165458ff",
+      "title": "walidboulanouar/freefall",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "ai-agent",
+        "claude",
+        "computer-use"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "published_at": "2026-12-15T00:03:35+00:00",
+      "metrics": {
+        "stars": 38735,
+        "forks": 6516,
+        "language": "Python"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "65d5d0cc3d7f",
+      "title": "51bodila/all-uncensored-ai",
+      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "abliterated",
+        "cli",
+        "gguf"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "published_at": "2026-12-10T16:25:28+00:00",
+      "metrics": {
+        "stars": 8358,
+        "forks": 919,
+        "language": "Python"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "f30cb6133665",
+      "title": "lymvista/DeskDive",
+      "summary": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "codex",
+        "computer-use",
+        "computer-use-agent"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/lymvista/DeskDive",
+      "published_at": "2026-12-15T09:45:49+00:00",
+      "metrics": {
+        "stars": 5021,
+        "forks": 553,
+        "language": "Rust"
+      },
+      "score": 84.6
+    }
+  ],
+  "stats": {
+    "sources_total": 8,
+    "sources_ok": 6,
+    "sources_failed": [],
+    "candidates": 54,
+    "selected": 10,
+    "max_items": 10,
+    "mode": "rule",
+    "llm_model": ""
+  },
+  "disclaimer": "内容由程序从公开信息源自动采集整理，版权归原作者所有，请以原文为准。"
+}

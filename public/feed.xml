@@ -5,8 +5,21 @@
     <link>https://yangyongzhen.github.io/ai-daily/</link>
     <description>每天自动整理 AI、开源与科技领域值得关注的公开信息。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:13:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:18:27 GMT</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://yangyongzhen.github.io/ai-daily/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-22 · 今日 AI 与科技精选</title>
+      <link>https://yangyongzhen.github.io/ai-daily/posts/2026-12-22.html</link>
+      <guid isPermaLink="true">https://yangyongzhen.github.io/ai-daily/posts/2026-12-22.html</guid>
+      <pubDate>Tue, 22 Dec 2026 03:18:27 GMT</pubDate>
+      <description>今天从 6 个公开信息源中筛出 10 条动态，覆盖模型、开源、产品与行业观察，按热度与时效综合排序，供你快速浏览。
+
+· Kimi K3.2 Flash
+· Upload your agent logs to accelerate open-source LLM research
+· Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+· OpenAI wants partners for GPT-Ada, a powerful unreleased AI model
+· Nvidia scandal propels Congress to crack down on chip exports</description>
+    </item>
     <item>
       <title>2026-12-21 · 今日 AI 与科技精选</title>
       <link>https://yangyongzhen.github.io/ai-daily/posts/2026-12-21.html</link>
