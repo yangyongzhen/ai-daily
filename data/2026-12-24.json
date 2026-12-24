@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T10:31:32+08:00",
+  "title": "2026-12-24 · 今日 AI 与科技精选",
+  "intro": "今天从 6 个公开信息源中筛出 10 条动态，覆盖模型、开源、产品与行业观察，按热度与时效综合排序，供你快速浏览。",
+  "keywords": [
+    "工具",
+    "模型",
+    "研究",
+    "开源"
+  ],
+  "editor_note": "",
+  "items": [
+    {
+      "id": "ecbd24300b04",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "summary": "点击阅读原文查看完整内容。",
+      "why": "",
+      "category": "工具",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "published_at": "2026-12-23T19:56:25+00:00",
+      "metrics": {
+        "points": 118,
+        "comments": 61
+      },
+      "score": 105.37
+    },
+    {
+      "id": "58d4ec7e11f6",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "summary": "点击阅读原文查看完整内容。",
+      "why": "",
+      "category": "模型",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "published_at": "2026-12-23T17:46:50+00:00",
+      "metrics": {
+        "points": 352,
+        "comments": 169
+      },
+      "score": 104.51
+    },
+    {
+      "id": "cce041ff7b98",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "summary": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the X…",
+      "why": "",
+      "category": "模型",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "published_at": "2026-12-23T19:26:21+00:00",
+      "metrics": {
+        "points": 441,
+        "comments": 181
+      },
+      "score": 103.17
+    },
+    {
+      "id": "8ad5fed32f44",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "why": "",
+      "category": "研究",
+      "tags": [
+        "研究"
+      ],
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "published_at": "2026-12-23T18:51:10+00:00",
+      "metrics": {},
+      "score": 87.93
+    },
+    {
+      "id": "9118165458ff",
+      "title": "walidboulanouar/freefall",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "ai-agent",
+        "claude",
+        "computer-use"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "published_at": "2026-12-15T00:03:35+00:00",
+      "metrics": {
+        "stars": 41730,
+        "forks": 6973,
+        "language": "Python"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "f30cb6133665",
+      "title": "lymvista/DeskDive",
+      "summary": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "claude-code",
+        "codex",
+        "computer-use"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/lymvista/DeskDive",
+      "published_at": "2026-12-15T09:45:49+00:00",
+      "metrics": {
+        "stars": 5880,
+        "forks": 665,
+        "language": "Rust"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "4d79a1f42701",
+      "title": "SirilLM/siri-llm",
+      "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "开源"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "published_at": "2026-12-16T14:01:50+00:00",
+      "metrics": {
+        "stars": 2706,
+        "forks": 313,
+        "language": "JavaScript"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "f1007becec1d",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "why": "",
+      "category": "模型",
+      "tags": [
+        "模型"
+      ],
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "published_at": "2026-12-23T22:19:38+00:00",
+      "metrics": {},
+      "score": 84.32
+    },
+    {
+      "id": "062f78dc79a5",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal model…",
+      "why": "",
+      "category": "研究",
+      "tags": [
+        "研究"
+      ],
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "published_at": "2026-12-23T16:24:01+00:00",
+      "metrics": {},
+      "score": 84.2
+    },
+    {
+      "id": "4c4c242462d9",
+      "title": "Claude is refusing to do a ton of math now",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain…",
+      "why": "",
+      "category": "模型",
+      "tags": [
+        "模型"
+      ],
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "published_at": "2026-12-23T15:30:08+00:00",
+      "metrics": {},
+      "score": 83.84
+    }
+  ],
+  "stats": {
+    "sources_total": 8,
+    "sources_ok": 6,
+    "sources_failed": [],
+    "candidates": 55,
+    "selected": 10,
+    "max_items": 10,
+    "mode": "rule",
+    "llm_model": ""
+  },
+  "disclaimer": "内容由程序从公开信息源自动采集整理，版权归原作者所有，请以原文为准。"
+}
