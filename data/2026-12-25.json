@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T10:29:48+08:00",
+  "title": "2026-12-25 · 今日 AI 与科技精选",
+  "intro": "今天从 6 个公开信息源中筛出 10 条动态，覆盖模型、开源、产品与行业观察，按热度与时效综合排序，供你快速浏览。",
+  "keywords": [
+    "模型",
+    "动态",
+    "AI",
+    "开源"
+  ],
+  "editor_note": "",
+  "items": [
+    {
+      "id": "2bf5e7af911e",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "点击阅读原文查看完整内容。",
+      "why": "",
+      "category": "模型",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "published_at": "2026-12-24T11:33:09+00:00",
+      "metrics": {
+        "points": 1093,
+        "comments": 667
+      },
+      "score": 107.02
+    },
+    {
+      "id": "b69b027394e4",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "summary": "点击阅读原文查看完整内容。",
+      "why": "",
+      "category": "动态",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "published_at": "2026-12-23T19:17:45+00:00",
+      "metrics": {
+        "points": 1057,
+        "comments": 377
+      },
+      "score": 95.52
+    },
+    {
+      "id": "5f7737384f2a",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "summary": "点击阅读原文查看完整内容。",
+      "why": "",
+      "category": "动态",
+      "tags": [
+        "HN"
+      ],
+      "source": "Hacker News",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "published_at": "2026-12-24T21:58:46+00:00",
+      "metrics": {
+        "points": 174,
+        "comments": 47
+      },
+      "score": 95.19
+    },
+    {
+      "id": "06ae7d563424",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "why": "",
+      "category": "AI",
+      "tags": [
+        "AI"
+      ],
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published_at": "2026-12-24T22:32:42+00:00",
+      "metrics": {},
+      "score": 89.42
+    },
+    {
+      "id": "1d036cc678c8",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "why": "",
+      "category": "模型",
+      "tags": [
+        "模型"
+      ],
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "metrics": {},
+      "score": 86.4
+    },
+    {
+      "id": "9118165458ff",
+      "title": "walidboulanouar/freefall",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "ai-agent",
+        "claude",
+        "computer-use"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "published_at": "2026-12-15T00:03:35+00:00",
+      "metrics": {
+        "stars": 42796,
+        "forks": 7148,
+        "language": "Python"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "f30cb6133665",
+      "title": "lymvista/DeskDive",
+      "summary": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "claude-code",
+        "codex",
+        "computer-use"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/lymvista/DeskDive",
+      "published_at": "2026-12-15T09:45:49+00:00",
+      "metrics": {
+        "stars": 6152,
+        "forks": 695,
+        "language": "Rust"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "4d79a1f42701",
+      "title": "SirilLM/siri-llm",
+      "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "开源"
+      ],
+      "source": "GitHub 新项目",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "published_at": "2026-12-16T14:01:50+00:00",
+      "metrics": {
+        "stars": 2760,
+        "forks": 317,
+        "language": "JavaScript"
+      },
+      "score": 84.6
+    },
+    {
+      "id": "035a499f20c1",
+      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+      "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文",
+      "why": "",
+      "category": "开源",
+      "tags": [
+        "开源"
+      ],
+      "source": "少数派",
+      "url": "https://sspai.com/post/121513",
+      "published_at": "2026-12-25T00:49:03+00:00",
+      "metrics": {},
+      "score": 82.63
+    },
+    {
+      "id": "eb9acc409f63",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even nam…",
+      "why": "",
+      "category": "模型",
+      "tags": [
+        "模型"
+      ],
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "published_at": "2026-12-24T10:50:37+00:00",
+      "metrics": {},
+      "score": 81.99
+    }
+  ],
+  "stats": {
+    "sources_total": 8,
+    "sources_ok": 6,
+    "sources_failed": [],
+    "candidates": 54,
+    "selected": 10,
+    "max_items": 10,
+    "mode": "rule",
+    "llm_model": ""
+  },
+  "disclaimer": "内容由程序从公开信息源自动采集整理，版权归原作者所有，请以原文为准。"
+}
